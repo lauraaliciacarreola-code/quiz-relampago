@@ -1,0 +1,13 @@
+{
+  "name": "quiz-relampago",
+  "version": "1.0.0",
+  "description": "Quiz en vivo con PIN y QR. Los jugadores entran sin cuenta.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
